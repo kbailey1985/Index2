@@ -1,0 +1,325 @@
+/* General website styling */
+@font-face {
+    font-family: Engravers MT;
+    src: url("Fonts/ENGR.TFF");
+}
+
+html {
+    background-image: url("../Images/Background.png");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*header stuff */
+header {
+    background-image: url("../Images/background2.png");
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding-bottom: 20px;
+    overflow: auto;
+    & img {
+        float: left;
+        margin-left: 20px;
+        margin-top: 10px;
+        border: 2px solid black;
+    }
+    & h1 {
+        text-indent: 30px;
+        padding-top: 60px;
+        font-size: 40px;
+        font-family: Engravers MT;
+        color: white;
+        /* My sister had a suggestion to add a black outline to the header text, so I ended up searching up how to do that */
+        text-shadow: 3px 3px 0 black;
+    }
+}
+
+/* navigation bar stuff */
+nav {
+    background-color: rgb(66, 1, 66);
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    & ul {
+        list-style-type: none;
+        margin: 0;
+    }
+    & a {
+        display: block;
+        text-decoration: none;
+        color: white;
+        font-family: Cambria;
+    }
+}
+
+.menu {
+    display: flex;
+    justify-content: space-evenly;
+    font-family: Cambria;
+    font-size: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.menu-btn {
+		display: none;
+}
+
+#checkbox-toggle {
+    display: none;
+}
+
+#checkbox-toggle:checked {
+	display: none;
+}
+
+
+/* main content stuff */
+
+main {
+    background-color: white;
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+section {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    overflow: auto;
+    & h1 {
+        font-size: 40px;
+        font-family: Cambria;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+    & h2 {
+        font-size: 30px;
+        font-family: Cambria;
+        padding-top: 5px;     
+        padding-bottom: 5px;
+        color:rgb(66, 1, 66)
+    }
+    h3 {
+        font-size: 25px;
+        font-family: Cambria;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        color: rgb(66, 1, 66);
+    }
+    p {
+        font-family: Arial;
+        font-size: 20px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    a {
+        color:rgb(66, 1, 66);
+        font-family: Cambria;
+    }
+    & blockquote {
+        font-style: italic;
+        font-family: Arial;
+        Font-size: 20px;
+        text-indent: 20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+}
+
+aside {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    overflow: auto;
+}
+
+a {
+    color: darkred;
+    font-family: Arial;
+}
+
+img {
+    margin-right: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 20px ridge rgb(199, 199, 118);
+}
+
+
+caption {
+    font-size: 20px;
+    font-family: Arial;
+    font-style: italic;
+}
+
+table, td {
+    font-size: 20px;
+    font-family: Arial;
+}
+
+table {
+    border: 5px solid rgb(66, 1, 66);
+}
+
+td {
+    border-bottom: 1px solid rgb(66, 1, 66);
+    border-right: 1px solid rgb(66, 1, 66);
+}
+
+thead {
+    background-color:rgb(66, 1, 66);
+    color: white;
+}
+
+video {
+    margin-right: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 20px ridge rgb(199, 199, 118);
+}
+
+/* Fun facts box */
+.facts {
+    border: 5px solid rgb(66, 1, 66);
+    border-radius: 30px 30px 30px 30px;
+    max-width: 100%;
+    margin-left: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    overflow: auto;
+    & h3{
+        font-size: 30px;
+        text-align: center;
+        padding-left: 5px;
+        font-family: Cambria;
+    }
+    & ul {
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-bottom: 5px;
+    }
+    & li {
+        text-align: center;
+        list-style-type: none;
+        font-family: Arial;
+        font-size: 17px;
+    }
+}
+
+/* footer stuff */
+footer {
+    background-color: lightgrey;
+    font-family: Arial;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px 10px 10px 10px;
+}
+
+
+@media only screen and (max-width: 1021px) {
+    header {
+        h1 {
+            font-size: 30px;
+        }
+    }
+}
+
+@media only screen and (max-width: 807px) {
+    header {
+        h1 {
+            font-size: 20px;
+        }
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .menu-btn {
+	    display: block;
+	    padding: 20px;
+	    color: white;
+	    font-size: 30px;
+    }
+
+    .menu-btn::after {
+	    content: "\2630";
+    }
+
+    #checkbox-toggle {
+	    display: none;
+    }
+
+    #checkbox-toggle:checked ~ .menu {
+	    display: block;
+        padding-left: 20px;
+        padding-bottom: 20px;
+    }
+
+    #checkbox-toggle:checked ~ .menu-btn::after {
+	    content: "\2716";
+    }
+
+    section {
+        & h1 {
+            text-align: center;
+        }
+        & h2 {
+            text-align: center;
+        }
+        & h3 {
+            text-align: center;
+        }
+    }
+
+    img {
+        float: none;
+        display: block;
+        margin: auto;
+    }
+
+    video {
+        display: block;
+        margin: auto;
+    }
+
+    table {
+        margin: auto;
+    }
+}
+
+@media only screen and (max-width: 582px) {
+    header {
+        img {
+            width: 50px;
+        }
+        h1 {
+            padding-top: 30px;
+        }
+    }
+}
+
+@media only screen and (max-width: 529px) {
+    header {
+        img {
+            display: none;
+        }
+        h1 {
+            text-align: center;
+        }
+    }
+}

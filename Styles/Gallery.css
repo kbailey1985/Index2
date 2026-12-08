@@ -1,0 +1,29 @@
+section {
+    & h1 {
+        text-align: center;
+    }
+    & h2 {
+        text-align: center;
+    }
+}
+
+figure {
+    margin: 0;
+    width: 280px;
+    & img {
+        display: block;
+        width: 100%;
+    }
+}
+
+figcaption {
+    font-size: 17px;
+    font-family: Arial;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+}
